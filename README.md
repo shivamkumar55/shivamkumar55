@@ -7,7 +7,7 @@
 - 💻 I enjoy building beginner-friendly Java and JavaScript projects
 - 📚 I am improving my problem-solving skills
 - 🎯 My goal is to become a Software Developer
-- 📫 How to reach me: **shivamlodhirajput87@gmail.com mailto:shivamlodhirajput87@gmail.com**
+- 📫 How to reach me: **shivamlodhirajput87@gmail.com**
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shivam__lodhi06) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivam-kumar-37b902293) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Shivamlodhi87) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivamlodhirajput87@gmail.com) 
